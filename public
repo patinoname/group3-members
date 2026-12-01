@@ -1,0 +1,29 @@
+public/index.html
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GROUP 3 MEMBERS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>GROUP 3 MEMBERS</h1>
+    <p>WEBSITE GIỚI THIỆU NHÓM</p>
+</header>
+
+<main>
+    <h2>THÀNH VIÊN CỦA CHÚNG TÔI</h2>
+    <div id="members">Đang tải dữ liệu...</div>
+</main>
+
+<footer>
+    <p>Database: group3_database</p>
+    <p>© 2026 GROUP 3 MEMBERS</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
